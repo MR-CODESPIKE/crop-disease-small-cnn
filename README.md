@@ -12,7 +12,7 @@ tags:
 
 ## Model and run
 
-Original 19-class baseline. This repository contains this run only. The trained checkpoint is `weights/model_state_dict.pt`. The exact training source is available at `training/train_seven_models.py`.
+Original 19-class baseline. This repository contains this run only. On Hugging Face, the trained checkpoint is `weights/model_state_dict.pt`. On GitHub, download the checkpoint from the [v1.0.0 release](https://github.com/MR-CODESPIKE/crop-disease-small-cnn/releases/tag/v1.0.0) using this [direct asset link](https://github.com/MR-CODESPIKE/crop-disease-small-cnn/releases/download/v1.0.0/model_state_dict.pt). The exact training source is available at `training/train_seven_models.py`.
 
 The model was trained with pytorch on a Kaggle T4 GPU. It accepts 256 × 256 RGB images. Input normalization uses mean `[0.485, 0.456, 0.406]` and standard deviation `[0.229, 0.224, 0.225]`. The checkpoint was selected using validation macro-F1, then evaluated on the held-out test split.
 
@@ -33,7 +33,7 @@ This model predicts 19 labels. The ordered labels are listed in `class_names.jso
 
 ## Files
 
-- `weights/model_state_dict.pt` — trained checkpoint.
+- `weights/model_state_dict.pt` — checkpoint path in the Hugging Face repository; on GitHub, use the release asset link above.
 - `training/train_seven_models.py` — original training pipeline used for this model/run.
 - `results/metrics.json` — architecture, preprocessing, split sizes, selection details, and aggregate scores.
 - `results/per_class_test.csv` — per-class test precision, recall, F1, and support.

@@ -1,0 +1,56 @@
+{
+  "model": "small_cnn",
+  "architecture": "SmallCNN ResidualDownBlock reference architecture (~1.96M)",
+  "parameter_count": 1964691,
+  "initialization": "random initialization (scratch)",
+  "pretrained_weights": null,
+  "input_size": 256,
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "classes": [
+    "banana__black_sigatoka",
+    "banana__healthy",
+    "cassava__cbb",
+    "cassava__cbsd",
+    "cassava__cgm",
+    "cassava__cmd",
+    "cassava__healthy",
+    "maize__fall_armyworm",
+    "maize__healthy",
+    "maize__leaf_blight",
+    "maize__leaf_spot",
+    "maize__mln",
+    "maize__msv",
+    "rice__blast",
+    "rice__blb",
+    "rice__healthy",
+    "tomato__blight_curl",
+    "tomato__healthy",
+    "tomato__tuta"
+  ],
+  "seed": 42,
+  "device": "cuda",
+  "amp_enabled": true,
+  "epochs_requested": 12,
+  "epochs_completed": 12,
+  "patience": 4,
+  "best_epoch_by_validation_macro_f1": 12,
+  "best_validation_macro_f1": 0.8925617861981732,
+  "train_count": 29513,
+  "validation_count": 3009,
+  "test_count": 7855,
+  "test": {
+    "accuracy": 0.6746021642266072,
+    "macro_f1": 0.7071152144547843
+  },
+  "training_seconds": 2244.25,
+  "checkpoint_selection": "validation macro-F1; test evaluated once after checkpoint restoration"
+}

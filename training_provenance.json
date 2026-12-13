@@ -1,0 +1,43 @@
+{
+  "original_counts": {
+    "test": 7855,
+    "train": 27080,
+    "val": 3009
+  },
+  "combined_counts": {
+    "train": 29513,
+    "val": 3009,
+    "test": 7855
+  },
+  "original_sha256": "a5c5a536a3f5cf705f5850a3d45747d04a55ee27e89bd08f0c11dfd5c25b1a11",
+  "original_manifest": "/kaggle/input/datasets/abdulumar2244/clean-crop-disease-19c-v1/splits.csv",
+  "supplement_manifest": "/kaggle/working/crop_disease_7_models/supplement_data/supplement_manifest.csv",
+  "supplement_rows": 2433,
+  "classes": [
+    "banana__black_sigatoka",
+    "banana__healthy",
+    "cassava__cbb",
+    "cassava__cbsd",
+    "cassava__cgm",
+    "cassava__cmd",
+    "cassava__healthy",
+    "maize__fall_armyworm",
+    "maize__healthy",
+    "maize__leaf_blight",
+    "maize__leaf_spot",
+    "maize__mln",
+    "maize__msv",
+    "rice__blast",
+    "rice__blb",
+    "rice__healthy",
+    "tomato__blight_curl",
+    "tomato__healthy",
+    "tomato__tuta"
+  ],
+  "seed": 42,
+  "training_script": "/kaggle/src/script.py",
+  "input_clean_root": "/kaggle/input/datasets/abdulumar2244/clean-crop-disease-19c-v1/clean",
+  "no_source_images_copied": true,
+  "no_credentials_or_uploads": true,
+  "mxit_initialization_note": "No pretrained MXiT weights are supplied; MXiT-XS is trained from random initialization."
+}

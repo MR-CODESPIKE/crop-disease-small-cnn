@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3174,
+      "sha256": "f843ea9f3c1d5eb95c49e105cfd7661b18a53d39ffa1da06ad2db76bbfcf9e01"
+    },
+    {
+      "path": "class_names.json",
+      "bytes": 956,
+      "sha256": "a46a4a177a9b25339633bcbf3964975563dd6b849ad867cbea3da65170a036ea"
+    },
+    {
+      "path": "data_provenance.json",
+      "bytes": 6311,
+      "sha256": "d0436a4c72fd22aa5c75e79a9079f9a5d2068f5f3e1d0c81cbc16907a9627e2a"
+    },
+    {
+      "path": "model_config.json",
+      "bytes": 801,
+      "sha256": "6c795621d73245ace94d6f199897e83113b0833bfb2c7856a826c4321344f89b"
+    },
+    {
+      "path": "results/confusion_matrix.csv",
+      "bytes": 778,
+      "sha256": "d3d56bcabdcbf1d9be7d2c95b0c5e328de0084d39ff39deae4bf2e168ad61fe2"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 1319,
+      "sha256": "5376b288c08b3117b5b9040001be7b4719fed2e9e2caebb4407e78ebbce6e611"
+    },
+    {
+      "path": "results/per_class_test.csv",
+      "bytes": 937,
+      "sha256": "23d0efa7fbae2e63f610be159ba3faab42397729d4fde7b6370a7c0785ea315b"
+    },
+    {
+      "path": "results/training_history.csv",
+      "bytes": 1517,
+      "sha256": "76752adb9256dc29d2ad79d0ca2f0ca00ab057591cdd2325e230db51d22af95f"
+    },
+    {
+      "path": "run_metadata.json",
+      "bytes": 386,
+      "sha256": "bf59b982cf30dfd9434f6e0429110f21d983f070b4b7c3df14e243ac0a8ef4a6"
+    },
+    {
+      "path": "training/train_seven_models.py",
+      "bytes": 54320,
+      "sha256": "f1d39c619c4356521581bd8a76665e752bdb420f461408b587da5c4603529580"
+    },
+    {
+      "path": "training_provenance.json",
+      "bytes": 1276,
+      "sha256": "9b48469ddafae75a0855fe1f3311437feb9b4dae3cf89c0161cca81bf4d8158b"
+    },
+    {
+      "path": "weights/model_state_dict.pt",
+      "bytes": 7903093,
+      "sha256": "31196113c44592992ce3616e5e15ea1a87f1fd10aa3c49115affe448a3fc7997"
+    }
+  ]
+}

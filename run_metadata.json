@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "kaggle_kernel": "abdulumar2244/crop-disease-7-models-training",
+  "kaggle_kernel_version": 1,
+  "source_dataset": "abdulumar2244/clean-crop-disease-19c-v1",
+  "variant": "Original 19-class baseline",
+  "checkpoint_source": "Kaggle kernel output",
+  "source_images_copied": false,
+  "row_level_manifest_copied": false,
+  "raw_terminal_logs_copied": false
+}

@@ -1,0 +1,39 @@
+{
+  "model": "small_cnn",
+  "architecture": "SmallCNN ResidualDownBlock reference architecture (~1.96M)",
+  "framework": "pytorch",
+  "parameter_count": 1964691,
+  "input_size": 256,
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "classes": [
+    "banana__black_sigatoka",
+    "banana__healthy",
+    "cassava__cbb",
+    "cassava__cbsd",
+    "cassava__cgm",
+    "cassava__cmd",
+    "cassava__healthy",
+    "maize__fall_armyworm",
+    "maize__healthy",
+    "maize__leaf_blight",
+    "maize__leaf_spot",
+    "maize__mln",
+    "maize__msv",
+    "rice__blast",
+    "rice__blb",
+    "rice__healthy",
+    "tomato__blight_curl",
+    "tomato__healthy",
+    "tomato__tuta"
+  ],
+  "checkpoint_path": "weights/model_state_dict.pt"
+}

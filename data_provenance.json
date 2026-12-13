@@ -1,0 +1,170 @@
+{
+  "state": "complete",
+  "started_utc": "2026-12-11T07:38:41.366549+00:00",
+  "hf_repo": "MR-CODESPIKE/dataset",
+  "clean_input": "/kaggle/input/datasets/abdulumar2244/clean-crop-disease-19c-v1/clean",
+  "splits_sha256_before": "a5c5a536a3f5cf705f5850a3d45747d04a55ee27e89bd08f0c11dfd5c25b1a11",
+  "target_total_per_class": 3000,
+  "sources": {
+    "riceleafdiseasebd": {
+      "state": "complete",
+      "record_url": "https://data.mendeley.com/datasets/86s4jzj2m4/3",
+      "raw_artifacts": [
+        {
+          "name": "riceleafdiseasebd.zip",
+          "bytes": 5637768661,
+          "md5": "ded3754d87e88fba4aa4937b5f6041d4"
+        }
+      ],
+      "results": {
+        "unlabeled_or_excluded": 2,
+        "nested_archive_too_large": 1
+      },
+      "finished_utc": "2026-12-11T07:45:49.608564+00:00"
+    },
+    "riceleafbd": {
+      "state": "complete",
+      "record_url": "https://data.mendeley.com/datasets/kx9rx8p2mz/1",
+      "raw_artifacts": [
+        {
+          "name": "riceleafbd.zip",
+          "bytes": 497854830,
+          "md5": "34a904ab6d471575e5c22ba435afdf6b"
+        }
+      ],
+      "results": {
+        "added": 594,
+        "exact_duplicate": 65,
+        "near_duplicate": 15,
+        "unlabeled_or_excluded": 886
+      },
+      "finished_utc": "2026-12-11T07:47:38.639237+00:00"
+    },
+    "banglariceleaf_blb": {
+      "state": "complete",
+      "record_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/XAOBYW",
+      "raw_artifacts": [
+        {
+          "name": "Bacterial_Leaf_Blight_BLB.rar",
+          "bytes": 97259195,
+          "md5": "44a5f7f51649105990fd7cd9a1049f59"
+        }
+      ],
+      "results": {
+        "added": 1091,
+        "near_duplicate": 2
+      },
+      "finished_utc": "2026-12-11T07:48:22.910775+00:00"
+    },
+    "up_maize_field": {
+      "state": "complete",
+      "record_url": "https://researchdata.up.ac.za/articles/dataset/Diseases_of_maize_in_the_field/20237613",
+      "raw_artifacts": [
+        {
+          "name": "Database.csv",
+          "bytes": 112792,
+          "md5": "ec3023b1044dc19a5d2584b588ebe3d6"
+        },
+        {
+          "name": "ReadMe.txt",
+          "bytes": 1246,
+          "md5": "0fa8bf75e0ad8df3629a68a776886d2b"
+        },
+        {
+          "name": "leaf_images.zip",
+          "bytes": 10755639029,
+          "md5": "cec31c7f2bea1a669b7f98b9bdd7b617"
+        }
+      ],
+      "results": {
+        "multilabel_or_other_skipped": 1090,
+        "non_target_label": 495,
+        "csv_rows": 2355,
+        "unique_csv_paths": 2355,
+        "exclusive_gls_or_nclb_candidates": 770,
+        "metadata_only_artifact": 2,
+        "added": 748,
+        "unlabeled_or_excluded": 1585,
+        "exact_duplicate": 10,
+        "near_duplicate": 12
+      },
+      "finished_utc": "2026-12-11T08:05:29.693165+00:00"
+    }
+  },
+  "deferred_candidates": [
+    {
+      "source_id": "cassava_spectral_image",
+      "record_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/R0KL7R",
+      "reason": "CC0, but multipart RAR experiment archives total many GB and no image-level CBSD count or ready image-label join is published. Do not infer labels from experiment presence."
+    },
+    {
+      "source_id": "cassava_cgm_ccmt",
+      "record_url": "https://data.mendeley.com/datasets/bwh3zbpkpv/1",
+      "reason": "The clean cassava__cgm class already uses CCMT Cassava/green mite images; not an independent source. Do not map green mite to viral green mottle."
+    },
+    {
+      "source_id": "maize_faw_figshare",
+      "record_url": "https://figshare.com/articles/figure/_b_A_Thermal_and_RGB_Image_Dataset_for_Fall_Army_Worm_Detection_in_Maize_Leaves_b_/28388018",
+      "reason": "Figshare API reports no license metadata and original-vs-augmented image lineage and class counts are unclear. Inspect the landing-page rights and archives before public rehosting or adding."
+    },
+    {
+      "source_id": "maize_in_field_kaggle",
+      "record_url": "https://www.kaggle.com/datasets/hamishcrazeai/maize-in-field-dataset",
+      "reason": "Likely overlaps the University of Pretoria field collection by author and image totals; the University repository offers an explicit CC BY 4.0 source and label CSV, so the script uses that instead."
+    },
+    {
+      "source_id": "rice_blast_alt_mendeley",
+      "record_url": "https://data.mendeley.com/datasets/n8jpkpfz5p/1",
+      "reason": "Published class totals disagree with the record total; archive-level class and split audit needed before ingestion."
+    },
+    {
+      "source_id": "rice_blast_overview_mendeley",
+      "record_url": "https://data.mendeley.com/datasets/vwv3nry3wr/1",
+      "reason": "Paper and record disagree on original-image totals; only original images should be considered after archive-level reconciliation."
+    },
+    {
+      "source_id": "tomato_tuta_zenodo_4305416",
+      "record_url": "https://zenodo.org/records/4305416",
+      "reason": "The clean provenance already contains tuta_tz_zenodo/dataset_2 and the source has canopy-level plant labels; skip to avoid likely overlap and leaf-label mismatch."
+    }
+  ],
+  "failed_sources": [],
+  "finished_utc": "2026-12-11T08:09:22.303658+00:00",
+  "original_splits_sha256_after": "a5c5a536a3f5cf705f5850a3d45747d04a55ee27e89bd08f0c11dfd5c25b1a11",
+  "original_splits_unchanged": true,
+  "clean_class_totals_with_additions": {
+    "banana__black_sigatoka": 3000,
+    "banana__healthy": 3000,
+    "cassava__cbb": 3000,
+    "cassava__cbsd": 2189,
+    "cassava__cgm": 998,
+    "cassava__cmd": 3000,
+    "cassava__healthy": 3000,
+    "maize__fall_armyworm": 283,
+    "maize__healthy": 3000,
+    "maize__leaf_blight": 1966,
+    "maize__leaf_spot": 2050,
+    "maize__mln": 3000,
+    "maize__msv": 3000,
+    "rice__blast": 782,
+    "rice__blb": 1825,
+    "rice__healthy": 1042,
+    "tomato__blight_curl": 1689,
+    "tomato__healthy": 3000,
+    "tomato__tuta": 2406
+  },
+  "underfilled_targets": {
+    "rice__blast": 2218,
+    "rice__blb": 1175,
+    "maize__leaf_spot": 950,
+    "rice__healthy": 1958,
+    "maize__leaf_blight": 1034
+  },
+  "added_by_class": {
+    "rice__blb": 1434,
+    "rice__healthy": 251,
+    "maize__leaf_spot": 612,
+    "maize__leaf_blight": 136
+  },
+  "manifest": "clean/supplement_additions/supplement_manifest.csv"
+}
